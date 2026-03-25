@@ -1,0 +1,35 @@
+# Environnement virtuel
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Données
+data/raw/
+data/processed/
+*.csv
+*.xlsx
+!requirements.txt
+
+# Outputs
+*.png
+*.jpg
+visualizations/*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache/
+*.cache
